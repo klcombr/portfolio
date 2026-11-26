@@ -1,2 +1,15 @@
+node_modules/
+dist/
+screenshots/
+.freebuff/
+*.log
+
+# local scratch
+.bak/
 .DS_Store
-Thumbs.db
+
+# superseded static build (originals kept on disk, public/ holds the shipped copies)
+/js/
+/lib/
+/wall.jpg
+/portrait.jpg

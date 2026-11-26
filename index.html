@@ -1,500 +1,81 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
-<meta name="description" content="KL COM — Kauê Leandro, desenvolvedor full-stack em Praia Grande, SP. Agentes autônomos de IA, interfaces premium e automação que roda 24/7. Python, TypeScript, Go.">
-<meta name="author" content="Kauê Leandro — KL COM">
-<meta name="theme-color" content="#000000">
-<meta name="color-scheme" content="dark">
-<meta name="geo.region" content="BR-SP">
-<meta name="geo.placename" content="Praia Grande, São Paulo">
-<meta name="format-detection" content="telephone=no">
-<link rel="canonical" href="https://klcom.netlify.app/">
-<title>KL COM — Sistemas que rodam sozinhos</title>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#050505" />
+    <meta
+      name="description"
+      content="Kauê Leandro (KL), backend developer working with Python, TypeScript and Rust. Visual intelligence, systems engineering and automation."
+    />
+    <meta name="author" content="Kauê Leandro" />
+    <meta name="robots" content="index, follow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
 
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="KL COM">
-<meta property="og:title" content="KL COM — Sistemas que rodam sozinhos">
-<meta property="og:description" content="Desenvolvedor full-stack (Praia Grande, SP). Agentes autônomos, interfaces premium e automação que roda 24/7 sem depender de ninguém.">
-<meta property="og:url" content="https://klcom.netlify.app/">
-<meta property="og:image" content="https://klcom.netlify.app/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="KL COM — Kauê Leandro, desenvolvedor full-stack em Praia Grande, SP.">
-<meta property="og:locale" content="pt_BR">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="KL COM — Sistemas que rodam sozinhos">
-<meta name="twitter:description" content="Agentes autônomos, interfaces premium e automação que roda 24/7.">
-<meta name="twitter:image" content="https://klcom.netlify.app/og-image.png">
-<meta name="twitter:image:alt" content="KL COM — Kauê Leandro, desenvolvedor full-stack em Praia Grande, SP.">
+    <!-- Canonical -->
+    <link rel="canonical" href="https://klcom.netlify.app/" />
 
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/geist-latin-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/geist-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/geist-mono-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<!-- The italic accent face renders one word per headline. Preloaded because it
-     lands in the hero, above the fold, and a FOUT on it would be visible. -->
-<link rel="preload" href="fonts/instrument-serif-italic-400.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kauê Leandro, backend developer" />
+    <meta property="og:description" content="Backend developer working with Python, TypeScript and Rust. Visual intelligence, systems engineering and automation." />
+    <meta property="og:url" content="https://klcom.netlify.app/" />
+    <meta property="og:image" content="https://klcom.netlify.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kauê Leandro (KL), backend developer. Python, TypeScript, Rust." />
+    <meta property="og:site_name" content="Kauê Leandro" />
+    <meta property="og:locale" content="en_US" />
 
-<link rel="stylesheet" href="assets/css/base.css">
-<link rel="stylesheet" href="assets/css/home.css">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kauê Leandro, backend developer" />
+    <meta name="twitter:description" content="Backend developer working with Python, TypeScript and Rust. Visual intelligence, systems engineering and automation." />
+    <meta name="twitter:image" content="https://klcom.netlify.app/og.png" />
+    <meta name="twitter:image:alt" content="Kauê Leandro (KL), backend developer." />
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://klcom.netlify.app/#website",
-      "url": "https://klcom.netlify.app/",
-      "name": "KL COM",
-      "description": "Sistemas que rodam sozinhos.",
-      "inLanguage": "pt-BR",
-      "publisher": { "@id": "https://klcom.netlify.app/#person" }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://klcom.netlify.app/#person",
-      "name": "Kauê Leandro",
-      "alternateName": "KL COM",
-      "jobTitle": "Desenvolvedor Full-Stack & Automação com IA",
-      "url": "https://klcom.netlify.app/",
-      "email": "mailto:mxlsc@proton.me",
-      "image": "https://klcom.netlify.app/og-image.png",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Praia Grande",
-        "addressRegion": "SP",
-        "addressCountry": "BR"
-      },
-      "sameAs": ["https://github.com/klcombr", "https://wa.me/5513974140538"],
-      "knowsAbout": [
-        "Inteligência Artificial",
-        "Automação",
-        "Desenvolvimento Full-Stack",
-        "Python",
-        "TypeScript",
-        "Go",
-        "Design de Interface"
-      ]
-    }
-  ]
-}
-</script>
-</head>
+    <title>Kauê Leandro, backend developer</title>
 
-<body>
-<a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <!-- Self-hosted fonts: preload only what paints first. -->
+    <link rel="preload" href="/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/wall.avif" as="image" type="image/avif" fetchpriority="high" />
 
-<div class="progress" id="progress" aria-hidden="true"></div>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-<!-- Custom cursor. Only ever mounted on pointer:fine, never on touch. -->
-<div class="cursor" id="cursor" aria-hidden="true" hidden>
-  <span class="cursor__dot"></span>
-  <span class="cursor__label" id="cursor-label"></span>
-</div>
-
-<header class="masthead" id="masthead">
-  <a class="brand" href="/">KL COM</a>
-
-  <!-- Metadata bar: name / role / location, as an index card. -->
-  <dl class="masthead__meta" aria-hidden="true">
-    <div><dt>Nome</dt><dd>Kauê Leandro</dd></div>
-    <div><dt>Papel</dt><dd>Dev full-stack</dd></div>
-    <div><dt>Local</dt><dd>Praia Grande, SP</dd></div>
-  </dl>
-
-  <nav class="masthead__nav" aria-label="Principal">
-    <a href="#projetos">Projetos</a>
-    <a href="#servicos" data-optional>Serviços</a>
-    <a href="curriculo.html" data-optional>Currículo</a>
-    <a href="#contato" class="cta">Falar</a>
-  </nav>
-
-  <button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="false">
-    <span class="motion-toggle__label"><span class="mt-long">(Pausar motion)</span><span class="mt-short">(Pausar)</span></span>
-  </button>
-</header>
-
-<main id="main">
-
-  <!-- ══════════════ HERO ══════════════ -->
-  <section class="hero" id="top">
-    <canvas class="hero__gl" id="hero-gl" aria-hidden="true"></canvas>
-    <div class="hero__inner shell">
-
-      <p class="hero__status status" data-intro>
-        <i class="status__dot" aria-hidden="true"></i>Aberto a projetos
-      </p>
-
-      <h1 class="hero__title">
-        <span class="mask"><span data-intro-line>Sistemas</span></span>
-        <span class="mask"><span data-intro-line>que rodam</span></span>
-        <span class="mask"><span data-intro-line><em>sozinhos</em>.</span></span>
-      </h1>
-
-      <div class="hero__foot">
-        <p class="hero__lede" data-intro>
-          Agentes que atendem, automações que decidem, interfaces que vendem —
-          tudo conectado, tudo funcionando enquanto eu durmo.
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Kauê Leandro",
+        "alternateName": "KL",
+        "jobTitle": "Backend Developer",
+        "url": "https://klcom.netlify.app/",
+        "image": "https://klcom.netlify.app/og.png",
+        "email": "mailto:mxlsc@proton.me",
+        "address": { "@type": "PostalAddress", "addressLocality": "Praia Grande", "addressCountry": "BR" },
+        "knowsAbout": ["Python", "TypeScript", "Rust", "Artificial Intelligence", "Systems Engineering", "Automation"],
+        "sameAs": ["https://github.com/klcombr"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding: 48px; font-family: system-ui, sans-serif; color: #f2f2f2; background: #050505">
+        <h1 style="font-size: 28px; margin: 0 0 12px">Kauê Leandro (KL)</h1>
+        <p style="margin: 0 0 16px; color: #9a9a9a">
+          Backend developer working with Python, TypeScript and Rust. Visual intelligence, systems
+          engineering and automation.
         </p>
-
-        <div class="hero__actions" data-intro>
-          <a class="btn btn--solid" href="#projetos" data-magnet data-cursor="Ver">
-            Ver projetos <span class="btn__arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="btn btn--ghost" href="curriculo.html" data-magnet>Ver currículo</a>
-        </div>
-      </div>
-
-      <!-- The cue sits before the portrait in DOM order so it stays above the
-           fold on mobile, where the portrait would otherwise push it down.
-           Desktop is unaffected: every hero child is placed by named grid area. -->
-      <p class="hero__cue" data-intro><span aria-hidden="true">↓</span> Role, devagar</p>
-
-      <div class="hero__art" data-intro>
-        <!-- Retrato recuperado do stash pre-rebuild (stash@{0}, 2026-10-02).
-             Arte fixa de 100x63 em Geist Mono, servida inline porque o CSP
-             proíbe fetch(); <pre> é HTML, então não toca em script-src. -->
-<pre class="ascii-art" aria-label="Retrato em ASCII art">
-                                    .........................  .            .++++++++++++++=======--
-                                     . ...................        .         :++++++++++++++++=====--
-                                        .. .       .... .                   :+******+++++++++++++==-
-                                           .    ..   ........   ......      :+******++++++++++++===-
-                               .           ... ........ ...........         :****++++++++++++++===--
-                                                ...................         :=++++++++++++++++==----
-                                                       ..........          .-====++++++++++++====---
-..                                           .:-==----:..........           :+++==++++**++*+++====--
-                      .......... .... ...:-==+<span class="lit">#%%%@%%%##%%</span>*+=:..            -*++***+********++====--
-                                     .-+<span class="lit">##</span>*<span class="lit">#@@@%%@@%#%%@@@@@%</span>*-:............-===+++++****+++++====--
-                                ....=<span class="lit">#</span>*<span class="lit">%%%#%@@@@@@@@@@@@@@@@@@%</span>-..                ...........::::::+
-                               .+++<span class="lit">#%%####%</span>*<span class="lit">#%%%@@@%%#</span>*<span class="lit">#%%@@@@@%</span>+-.                               .-
-                             ..:-<span class="lit">#%%%%</span>*=-=+--========---=++*<span class="lit">##%@@</span>*:....                           ..
-                             .:::<span class="lit">#%%</span>+-..:..:::::--------------+<span class="lit">%@@</span>-...........                     .
-                              .:=<span class="lit">##</span>=:........::::::-----------:=<span class="lit">%@</span>+.
-                               +<span class="lit">##</span>=:..........:::::::::::----::-*<span class="lit">%%</span>:
-                              -<span class="lit">%%</span>*=:.. ...::::-:::---==++++===-:=<span class="lit">%%</span>:
-                             .-<span class="lit">@%#</span>=..-==+***<span class="lit">##</span>*=---=+<span class="lit">#%###</span>****+--*<span class="lit">#</span>:
-                               +<span class="lit">##</span>-:-++++++**<span class="lit">##</span>*===+**+++====----*<span class="lit">#</span>.
-                               -<span class="lit">##</span>:.--===+***+++::-=*+**<span class="lit">###</span>**+=--+<span class="lit">#</span>.
-                               .<span class="lit">##</span>..-=++*<span class="lit">##</span>**++=:.:-+++++****+=--+<span class="lit">#</span>.                              .
-                                =*:...:-==--=--: .::==-=-====----=*=.                          .....
-                                --.:...:::::::. .::-:------------:==:                           ....
-                               :-:..::::::::::-==---=+-===-----:::-==                         .....
-                               :-:....::::::.:+*+===+*=------:::::=+-                         ......
-                               .::..:::::::..:-+++++*++=------::::==-                     ..........
-                                ..:.::::--=--======+++++**+=---::-==:                    ...........
-                                .:-.:::-=+***+++++++++++**+==----...                  ..............
-                                   .:::-===-----=============----.                  ................
-                                    :--:---::-==++++++===-==----:                   ................
-                                     :-::-:::::--=======--------                   .................
-                                      :-:::::...::-------------                    .................
-                                      .::::::::------------===:                    .................
-                                      .:--======+++++++++++===:              ..  . .................
-                                      :::-=+************++===-*<span class="lit">#</span>+:.          .......................
-                                  .-+<span class="lit">#</span>-::::-=++*****++++====--*<span class="lit">@@@#</span>- . .............................
-                                :+<span class="lit">%@@@</span>-:::::--================+<span class="lit">#@@@@</span>= ..............................
-                              .=<span class="lit">%@@@@</span>=.::::::-===============++*<span class="lit">#%@%#</span>:.  ...........................
-                             .+<span class="lit">%@@@@</span>+.:::::::--=============++***<span class="lit">#%%###</span>*=:..........................
-   ....  .      ...      .:-=-=*<span class="lit">%#</span>+*-.:::::::---========+*+*****<span class="lit">##%%#%@@@@##</span>+=-:....................
-...........   ..   ..:-=+**=:-=+*<span class="lit">##%#</span>*-:::::-=========*<span class="lit">%%%%%#</span>**<span class="lit">###%@@@@@@@@@@%%%#</span>*=-::..............
-.............  .:-=+**<span class="lit">###</span>=-:=+*<span class="lit">%%@@@@@@#</span>:::---=======-*<span class="lit">#%%%%%%%@@%@@@@@@%%%%%%%%%%%%%#</span>*-............
-.............:-+**<span class="lit">#####</span>*=++++<span class="lit">%@@@@@@@@@@</span>+:::--------==<span class="lit">#</span>*<span class="lit">###%%%@@@@@@@@@%%%%%%%%%%%%#%%#%</span>+...........
-...........:=**<span class="lit">#</span>**<span class="lit">#####</span>**<span class="lit">###%@@@@@@@@@@@</span>*.:::----::-+*<span class="lit">##</span>*<span class="lit">##%%@@@@@@@@@@%@@%%%%%%%%%%%##%%#</span>+-........
-..........=***<span class="lit">###########%#%@@@@@@@@@@@@</span>+:::::::...=<span class="lit">##%%#</span>*<span class="lit">#%%@@@@@@@@@%%@@%%%%%%%%%%%######%</span>*=:.....
-........:+<span class="lit">#</span>*<span class="lit">#</span>*<span class="lit">%%######%#%%%@@@@@@@@@%@@%</span>*=-:::.....+<span class="lit">%%%%%%%%@@@@@@@@@@%@@%%%%%%%%%%%%%%%#%%%%%</span>*:....
-.......:*<span class="lit">#%###@%%%%%#%%#%%%@@@@@@@@%@@%</span>*=---::.....=<span class="lit">@@@@%@%@@@@@@@@@@@%@@%%%%%%%%%%%%%%%%%%%%###</span>+...
-......-*<span class="lit">##%#</span>*<span class="lit">%@%%%%%#%%%@%%@@@@@@@@@@@#</span>=-:::-::::::-<span class="lit">%@@@%@@@@@@@@@@@@@@@@%%%%%%%%%%%@%%%%%%%%%##</span>*=:.
-.....=<span class="lit">#@</span>*<span class="lit">#@##%@%%%%#%@#%@##%%@@@@@@@@@#</span>=--::::::::::+<span class="lit">%@@@@@@@@@@@@@@%@@@%%%%%%%%%%%%@%%%%%%%%%%###</span>*-
-....=<span class="lit">#%@</span>*<span class="lit">#@%#%@%%%##%%%@%</span>*<span class="lit">####%%%%%%%%%#</span>+--:::::--=++<span class="lit">%%@@@@@@@@@@@@@%%%%%%%%%%%%%%%@%%%%%%%%%%%%%##</span>+
-...=<span class="lit">##@%#%@%%%@%%%#%%#%@#</span>*<span class="lit">####%%%#%%%%%%%</span>*+=-=+*<span class="lit">#%#</span>*<span class="lit">%%%%@@@@@@@@@@@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%###</span>
-..-<span class="lit">###@%#@@%%%@%%%#%#%@%</span>*<span class="lit">#####%%###%%%%%%%%%%%@%</span>*<span class="lit">#</span>*<span class="lit">%%%%%%%%@@%@@@%%%%%%%%%%%%%%%%%@%%%%%%%%%%%%%%###</span>
-.-<span class="lit">##</span>*<span class="lit">%@%#%@#%@%%%##%#%@#</span>*<span class="lit">#####%%%##%%%%%%%%%%%%%#</span>+<span class="lit">%%%%%%%%@%%%@@%%%%%%%%%%%%%%%%%@@%%%%##%%%%%%%%%##</span>
-:*<span class="lit">##</span>*<span class="lit">%@%#%%#%%%%%####@%#</span>*<span class="lit">######%%##%%%%%%%%%%%%</span>:.::+<span class="lit">%%%%%@%%%%@%%%%%%%%%%%%%%%%%%@%%%%##%%%##%%%%%%#</span>
-*<span class="lit">##</span>*<span class="lit">#%@%#%%#%%%%%###%@%</span>**<span class="lit">%#####%%##%%%%%%%%%%@#</span>....=<span class="lit">%%%%%%%#%%%%%%%%%%%%%%%%%%%%%@%%%##%%##%%%%%%%##</span>
-<span class="lit">##</span>**<span class="lit">#%@%#%#%%%%%%###%%#</span>*<span class="lit">#%%####%%%##%%%%%%%%%%</span>+.. .*<span class="lit">@%%%%%%%%%%%%%%%%%%%%%%%%###%@%###%###%%#</span>*<span class="lit">#####%</span>
-<span class="lit">##</span>*<span class="lit">##%@@%%#%%%%%###%%%#</span>*<span class="lit">#%%####%%%###%%%%%%%%%##</span>**+<span class="lit">%%%%%%%%%%%%%%%%%%%%%%%%%%###%@%######%#</span>******<span class="lit">###</span>
-<span class="lit">#</span>**<span class="lit">##%@@%##%%%%%###%%%</span>**<span class="lit">#%%###</span>*<span class="lit">#%%####%%%%%%%%%%%%%%%%%%%%%%%%%##%%%%%%%%%%%#</span>*<span class="lit">##%@#</span>*<span class="lit">######</span>***<span class="lit">##</span>*****
-<span class="lit">#</span>*<span class="lit">###%@@%#%%%%%%###%%#</span>*<span class="lit">#%%%###</span>*<span class="lit">#%%%###%%%%%%%%%%%%%%%%%%%%%%%%%###%%%%%%%%##</span>**<span class="lit">##%%#####</span>*<span class="lit">#######</span>***<span class="lit">##</span>
-<span class="lit">#</span>*<span class="lit">###%%@%#%%%%%####%%#</span>*<span class="lit">#%%%###</span>*<span class="lit">#%%%%###%%%%%%%%%%%%%%%%%%%%%%%#</span>*==<span class="lit">#%%%%%%</span>+*+-*<span class="lit">#%%%#####</span>*<span class="lit">#####</span>*******
-<span class="lit">#####%%@%#%%%%%%##%%%#</span>+=<span class="lit">#%</span>*++++<span class="lit">########</span>*++<span class="lit">%%%%%%%#######%%%%##</span>++--*+***+====-+<span class="lit">#%%#</span>*<span class="lit">###</span>***<span class="lit">#####</span>******
-<span class="lit">###</span>**<span class="lit">%@@%%%%%##%##%%#</span>*=-**+--+=-+***+-=+<span class="lit">#</span>+******+++++++**<span class="lit">%%#</span>++-:---*=+=++=+=-+<span class="lit">#%%###</span>****<span class="lit">###</span>*<span class="lit">##</span>******
-<span class="lit">###</span>**<span class="lit">#%@%%%%######%#</span>----==+==+-:==*-=+==+==<span class="lit">#</span>===*+====+*<span class="lit">#</span>*<span class="lit">%#</span>=+=:.:--+==-=-=--=+<span class="lit">#%%###</span>****<span class="lit">#</span>*******<span class="lit">####</span>
-</pre>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════ MARQUEE ══════════════ -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track" id="marquee-track">
-      <span>Python</span><i>◆</i><span>TypeScript</span><i>◆</i><span>Go</span><i>◆</i>
-      <span>Agentes autônomos</span><i>◆</i><span>Automação</span><i>◆</i>
-      <span>Interfaces</span><i>◆</i><span>APIs REST</span><i>◆</i><span>Zero dependências</span><i>◆</i>
-    </div>
-  </div>
-
-  <!-- ══════════════ PROJETOS ══════════════ -->
-  <section class="section work" id="projetos" aria-labelledby="projetos-heading">
-    <div class="shell">
-      <div class="section__head">
-        <p class="eyebrow"><span class="eyebrow__index">01</span> Projetos</p>
-        <h2 class="section__title" id="projetos-heading" data-reveal>Sistemas em<br>produção<span class="dot">.</span></h2>
-        <p class="section__note" data-reveal>
-          Seis repositórios públicos. Cada um é um sistema inteiro — back-end,
-          front-end e o fio que liga os dois.
+        <p style="margin: 0">
+          <a href="https://github.com/klcombr" style="color: #ff3333">GitHub</a> ·
+          <a href="mailto:mxlsc@proton.me" style="color: #ff3333">mxlsc@proton.me</a>
         </p>
       </div>
-
-      <ol class="work__list">
-
-        <li class="work__row" data-reveal>
-          <a class="work__link" href="https://github.com/klcombr/journal" rel="noopener noreferrer" target="_blank" data-cursor="Código">
-            <span class="work__num" aria-hidden="true">01</span>
-            <span class="work__main">
-              <span class="work__name">journal</span>
-              <span class="work__desc">Diário pessoal com sincronização em tempo real. CLI, web, Android, desktop e servidor — cinco apps, um protocolo.</span>
-            </span>
-            <span class="work__stack">Python · FastAPI · JWT · WebSocket</span>
-            <span class="work__year">2026</span>
-            <span class="work__status">(ativo)</span>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-
-        <li class="work__row" data-reveal>
-          <a class="work__link" href="https://github.com/klcombr/cognis" rel="noopener noreferrer" target="_blank" data-cursor="Código">
-            <span class="work__num" aria-hidden="true">02</span>
-            <span class="work__main">
-              <span class="work__name">cognis</span>
-              <span class="work__desc">Plataforma de estudos adaptativa com IA. Decompõe qualquer assunto em um grafo de pré-requisitos e ajusta a prática ao seu erro.</span>
-            </span>
-            <span class="work__stack">TypeScript · React · FastAPI · SQLAlchemy</span>
-            <span class="work__year">2026</span>
-            <span class="work__status">(IA)</span>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-
-        <li class="work__row" data-reveal>
-          <a class="work__link" href="https://github.com/klcombr/scope-watch" rel="noopener noreferrer" target="_blank" data-cursor="Código">
-            <span class="work__num" aria-hidden="true">03</span>
-            <span class="work__main">
-              <span class="work__name">Scopewise</span>
-              <span class="work__desc">Controle de escopo e change orders para freelancers. Transforma pedido fora do escopo em documento cobrável, com aprovação por link.</span>
-            </span>
-            <span class="work__stack">TypeScript · React · FastAPI · bcrypt</span>
-            <span class="work__year">2026</span>
-            <span class="work__status">(SaaS)</span>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-
-        <li class="work__row" data-reveal>
-          <a class="work__link" href="https://github.com/klcombr/schoolflow" rel="noopener noreferrer" target="_blank" data-cursor="Código">
-            <span class="work__num" aria-hidden="true">04</span>
-            <span class="work__main">
-              <span class="work__name">SchoolFlow</span>
-              <span class="work__desc">SaaS de gestão operacional de escolas. Avisos, reservas de salas e biblioteca em fluxos administrativos automatizados.</span>
-            </span>
-            <span class="work__stack">TypeScript · NestJS · Next.js · Prisma</span>
-            <span class="work__year">2026</span>
-            <span class="work__status">(SaaS)</span>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-
-        <li class="work__row" data-reveal>
-          <a class="work__link" href="https://github.com/klcombr/openbridge" rel="noopener noreferrer" target="_blank" data-cursor="Código">
-            <span class="work__num" aria-hidden="true">05</span>
-            <span class="work__main">
-              <span class="work__name">OpenBridge</span>
-              <span class="work__desc">Hub pessoal celular ↔ PC. Node.js puro, zero dependências, instalável como PWA — o servidor inteiro cabe num arquivo.</span>
-            </span>
-            <span class="work__stack">Node.js · PWA · 0 deps</span>
-            <span class="work__year">2026</span>
-            <span class="work__status">(0 deps)</span>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-
-        <li class="work__row" data-reveal>
-          <a class="work__link" href="https://github.com/klcombr/Serpentia" rel="noopener noreferrer" target="_blank" data-cursor="Código">
-            <span class="work__num" aria-hidden="true">06</span>
-            <span class="work__main">
-              <span class="work__name">Serpentia</span>
-              <span class="work__desc">Laboratório de código interativo. Desafio diário de Python com editor, execução em tempo real e avaliação por IA.</span>
-            </span>
-            <span class="work__stack">Python · PySide6 · Gemini</span>
-            <span class="work__year">2025</span>
-            <span class="work__status">(desktop)</span>
-            <span class="work__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-
-      </ol>
-
-      <p class="work__more" data-reveal>
-        <a class="link-arrow" href="https://github.com/klcombr" rel="noopener noreferrer" target="_blank">
-          53 repositórios públicos desde setembro de 2024 <span class="btn__arrow" aria-hidden="true">↗</span>
-        </a>
-      </p>
-    </div>
-  </section>
-
-  <!-- ══════════════ STATEMENT ══════════════ -->
-  <section class="statement" id="manifesto" aria-labelledby="manifesto-heading">
-    <div class="shell">
-      <p class="eyebrow"><span class="eyebrow__index">02</span> Manifesto</p>
-      <h2 class="visually-hidden" id="manifesto-heading">Como eu trabalho</h2>
-      <p class="statement__text" data-statement>
-        Eu não construo sites. Eu construo sistemas que
-        <em>continuam funcionando</em> quando eu fecho o notebook —
-        agentes que atendem, automações que decidem e interfaces que
-        não precisam de mim para vender.
-      </p>
-    </div>
-  </section>
-
-  <!-- ══════════════ SERVIÇOS ══════════════ -->
-  <section class="section services" id="servicos" aria-labelledby="servicos-heading">
-    <div class="shell">
-      <div class="section__head">
-        <p class="eyebrow"><span class="eyebrow__index">03</span> Serviços</p>
-        <h2 class="section__title" id="servicos-heading" data-reveal>O que eu<br>entrego<span class="dot">.</span></h2>
-      </div>
-
-      <ol class="svc-list">
-        <li class="svc" data-reveal>
-          <span class="svc__num" aria-hidden="true">01</span>
-          <div class="svc__body">
-            <h3 class="svc__title">Agentes autônomos</h3>
-            <p>Sistemas que pensam e agem sozinhos. Atendimento, operações e decisões — escaláveis 24/7 sem depender de ninguém.</p>
-          </div>
-        </li>
-        <li class="svc" data-reveal>
-          <span class="svc__num" aria-hidden="true">02</span>
-          <div class="svc__body">
-            <h3 class="svc__title">Interfaces premium</h3>
-            <p>Design que convence antes do usuário entender por quê. Cada pixel com motivo, cada animação com propósito.</p>
-          </div>
-        </li>
-        <li class="svc" data-reveal>
-          <span class="svc__num" aria-hidden="true">03</span>
-          <div class="svc__body">
-            <h3 class="svc__title">Automação</h3>
-            <p>Processo manual vira automático. O que você fazia todo dia, o sistema faz melhor — e no horário.</p>
-          </div>
-        </li>
-        <li class="svc" data-reveal>
-          <span class="svc__num" aria-hidden="true">04</span>
-          <div class="svc__body">
-            <h3 class="svc__title">Integração</h3>
-            <p>Conectar o que está solto. APIs, bancos e ferramentas falando a mesma língua, sincronizados.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ══════════════ SOBRE ══════════════ -->
-  <section class="section about" id="sobre" aria-labelledby="about-heading">
-    <div class="shell about__grid">
-      <div class="about__side">
-        <p class="eyebrow"><span class="eyebrow__index">04</span> Sobre</p>
-        <dl class="about__meta">
-          <div><dt>Nome</dt><dd>Kauê Leandro</dd></div>
-          <div><dt>Marca</dt><dd>KL COM</dd></div>
-          <div><dt>Local</dt><dd>Praia Grande, SP — Brasil</dd></div>
-          <div><dt>Fuso</dt><dd>UTC-3 · remoto</dd></div>
-          <div><dt>Base</dt><dd>Python · TypeScript · Go</dd></div>
-          <div><dt>Desde</dt><dd>setembro de 2024</dd></div>
-        </dl>
-      </div>
-
-      <div class="about__main">
-        <h2 class="visually-hidden" id="about-heading">Sobre Kauê Leandro</h2>
-        <blockquote class="about__quote" data-reveal>
-          Cada projeto começa com a mesma pergunta:
-          <em>o que essa coisa faz quando eu não estou olhando?</em>
-        </blockquote>
-        <div class="about__body">
-          <p data-reveal>
-            Construo agentes autônomos, APIs REST, CLIs e interfaces — sistemas
-            completos, do back-end ao front-end. São 53 repositórios públicos
-            no GitHub desde setembro de 2024, e a maioria deles é um sistema
-            inteiro, não um exercício.
-          </p>
-          <p data-reveal>
-            Não é tecnologia por tecnologia. É liberdade: menos tarefa manual,
-            mais tempo decidindo o que importa.
-          </p>
-          <p data-reveal>
-            <a class="link-arrow" href="curriculo.html">
-              Ler o currículo completo <span class="btn__arrow" aria-hidden="true">→</span>
-            </a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════ CONTATO ══════════════ -->
-  <section class="contact" id="contato" aria-labelledby="contato-heading">
-    <div class="shell">
-      <h2 class="contact__title" id="contato-heading" data-reveal>
-        Vamos<br>conversar<span class="dot">.</span>
-      </h2>
-      <p class="contact__sub" data-reveal>
-        Procurando alguém para construir sistemas que rodam sozinhos, ou uma
-        interface que converte? Primeira mensagem e vamos entender o problema.
-      </p>
-
-      <div class="contact__grid">
-        <a class="contact__card" href="mailto:mxlsc@proton.me" data-reveal data-magnet data-cursor="Email">
-          <span class="contact__label">Email</span>
-          <span class="contact__value">mxlsc@proton.me</span>
-          <span class="contact__hint">Trabalho remoto</span>
-        </a>
-        <a class="contact__card" href="https://wa.me/5513974140538" rel="noopener noreferrer" target="_blank" data-reveal data-magnet data-cursor="WhatsApp">
-          <span class="contact__label">WhatsApp</span>
-          <span class="contact__value">+55 13 97414-0538</span>
-          <span class="contact__hint">Brasil · UTC-3</span>
-        </a>
-        <a class="contact__card" href="https://github.com/klcombr" rel="noopener noreferrer" target="_blank" data-reveal data-magnet data-cursor="GitHub">
-          <span class="contact__label">GitHub</span>
-          <span class="contact__value">@klcombr</span>
-          <span class="contact__hint">53 repositórios públicos</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="shell footer__inner">
-    <span>KL COM — 2026 · Praia Grande, SP</span>
-    <nav class="footer__links" aria-label="Rodapé">
-      <a href="#projetos">Projetos</a>
-      <a href="#servicos">Serviços</a>
-      <a href="#sobre">Sobre</a>
-      <a href="curriculo.html">Currículo</a>
-      <a href="https://github.com/klcombr" rel="noopener noreferrer" target="_blank">GitHub</a>
-    </nav>
-  </div>
-</footer>
-
-<!-- Classic scripts, not modules: GSAP and Lenis ship as UMD globals, and the
-     CSP forbids inline script, so they must be separate same-origin files.
-     main.js is a module and reads the globals they left on window. -->
-<script src="vendor/gsap.min.js"></script>
-<script src="vendor/ScrollTrigger.min.js"></script>
-<script src="vendor/SplitText.min.js"></script>
-<script src="vendor/lenis.min.js"></script>
-<script type="module" src="assets/js/main.js"></script>
-</body>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
